@@ -7,8 +7,9 @@
 <meta name="description" content="밀알두레학교 홈페이지 새 디자인 시안">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<link rel="preload" as="image" href="images/hero-1.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,125 +18,263 @@
 
 <header class="nav">
   <div class="container nav__bar">
-    <a class="wordmark" href="https://miraldure.com/">밀알두레학교</a>
+    <a class="logo" href="https://miraldure.com/"><img src="images/logo.png" width="170" height="45" alt="밀알두레학교"></a>
     <nav class="nav__links" aria-label="주요 메뉴">
       <a href="https://miraldure.com/Page/Index/14">학교 소개</a>
+      <a href="https://miraldure.com/Link/Index/35183">교육과정</a>
+      <a href="https://miraldure.com/Board/Index/27">학교생활</a>
       <a href="https://miraldure.com/Page/Index/34">입학안내</a>
-      <a href="https://miraldure.com/Board/Index/27">학교생활 안내</a>
-      <a href="https://miraldure.com/Board/Index/29">교육이야기</a>
       <a href="https://miraldure.com/Page/Index/24">후원안내</a>
     </nav>
-    <details class="menu">
-      <summary>전체 메뉴</summary>
-      <div class="menu__panel">
-        <div class="container menu__grid">
-          <div><h3>학교 소개</h3><ul>
-            <li><a href="https://miraldure.com/Page/Index/14">인사말</a></li>
-            <li><a href="https://miraldure.com/Page/Index/15">교육이념</a></li>
-            <li><a href="https://miraldure.com/Page/Index/16">학교의 특색 및 교육의 기본 방향</a></li>
-            <li><a href="https://miraldure.com/Page/Index/19">학교 연혁</a></li>
-            <li><a href="https://miraldure.com/Page/Index/23">학교건축 이야기</a></li>
-            <li><a href="https://miraldure.com/Link/Index/85">교직원 소개</a></li>
-            <li><a href="https://miraldure.com/Page/Index/25">찾아오시는 길</a></li>
-          </ul></div>
-          <div><h3>학교생활 안내</h3><ul>
-            <li><a href="https://miraldure.com/Board/Index/27">전체 공지사항</a></li>
-            <li><a href="https://miraldure.com/Page/Index/28936">학교버스노선 안내</a></li>
-            <li><a href="https://miraldure.com/Board/Index/30">매월 식단표</a></li>
-            <li><a href="https://miraldure.com/Board/Index/31">미디어갤러리</a></li>
-            <li><a href="https://miraldure.com/Board/Index/9460">생활규정 및 각종양식</a></li>
-          </ul></div>
-          <div><h3>입학안내</h3><ul>
-            <li><a href="https://miraldure.com/Page/Index/34">전형안내</a></li>
-            <li><a href="https://miraldure.com/Board/Index/35">입학서류 자료실</a></li>
-            <li><a href="https://miraldure.com/Link/Index/34094">신편입 (온라인 접수)</a></li>
-            <li><a href="https://miraldure.com/Board/Index/36">자주 묻는 질문</a></li>
-            <li><a href="https://miraldure.com/Board/Index/30618">Q &amp; A</a></li>
-          </ul></div>
-          <div><h3>교육과정</h3><ul>
-            <li><a href="https://miraldure.com/Link/Index/35183">초등과정</a></li>
-            <li><a href="https://miraldure.com/Link/Index/35188">중등과정</a></li>
-            <li><a href="https://miraldure.com/Link/Index/35189">고등과정</a></li>
-            <li><a href="https://miraldure.com/Link/Index/43">소명과 진학</a></li>
-          </ul></div>
-          <div><h3>교육이야기</h3><ul>
-            <li><a href="https://miraldure.com/Board/Index/29">밀내음 소식지</a></li>
-            <li><a href="https://miraldure.com/Board/Index/14866">교실 이야기</a></li>
-            <li><a href="https://miraldure.com/Board/Index/14874">학교장 러브레터</a></li>
-          </ul></div>
-          <div><h3>마을과 신앙</h3><ul>
-            <li><a href="https://miraldure.com/Link/Index/45">밀알두레마을</a></li>
-            <li><a href="https://miraldure.com/Page/Index/47">신앙교육</a></li>
-            <li><a href="https://miraldure.com/Page/Index/53">교육연구소</a></li>
-            <li><a href="https://miraldure.com/Page/Index/24">후원안내</a></li>
-          </ul></div>
+    <div class="nav__end">
+      <a class="btn btn--primary btn--small" href="https://miraldure.com/Board/Index/30618">입학 상담</a>
+      <details class="menu">
+        <summary>전체 메뉴</summary>
+        <div class="menu__panel">
+          <div class="container menu__grid">
+            <div><h3>학교 소개</h3><ul>
+              <li><a href="https://miraldure.com/Page/Index/14">인사말</a></li>
+              <li><a href="https://miraldure.com/Page/Index/15">교육이념</a></li>
+              <li><a href="https://miraldure.com/Page/Index/16">학교의 특색 및 교육의 기본 방향</a></li>
+              <li><a href="https://miraldure.com/Page/Index/19">학교 연혁</a></li>
+              <li><a href="https://miraldure.com/Page/Index/23">학교건축 이야기</a></li>
+              <li><a href="https://miraldure.com/Link/Index/85">교직원 소개</a></li>
+              <li><a href="https://miraldure.com/Page/Index/25">찾아오시는 길</a></li>
+            </ul></div>
+            <div><h3>학교생활 안내</h3><ul>
+              <li><a href="https://miraldure.com/Board/Index/27">전체 공지사항</a></li>
+              <li><a href="https://miraldure.com/Page/Index/28936">학교버스노선 안내</a></li>
+              <li><a href="https://miraldure.com/Board/Index/30">매월 식단표</a></li>
+              <li><a href="https://miraldure.com/Board/Index/31">미디어갤러리</a></li>
+              <li><a href="https://miraldure.com/Board/Index/9460">생활규정 및 각종양식</a></li>
+            </ul></div>
+            <div><h3>입학안내</h3><ul>
+              <li><a href="https://miraldure.com/Page/Index/34">전형안내</a></li>
+              <li><a href="https://miraldure.com/Board/Index/35">입학서류 자료실</a></li>
+              <li><a href="https://miraldure.com/Link/Index/34094">신편입 (온라인 접수)</a></li>
+              <li><a href="https://miraldure.com/Board/Index/36">자주 묻는 질문</a></li>
+              <li><a href="https://miraldure.com/Board/Index/30618">Q &amp; A</a></li>
+            </ul></div>
+            <div><h3>교육과정</h3><ul>
+              <li><a href="https://miraldure.com/Link/Index/35183">초등과정</a></li>
+              <li><a href="https://miraldure.com/Link/Index/35188">중등과정</a></li>
+              <li><a href="https://miraldure.com/Link/Index/35189">고등과정</a></li>
+              <li><a href="https://miraldure.com/Link/Index/43">소명과 진학</a></li>
+            </ul></div>
+            <div><h3>교육이야기</h3><ul>
+              <li><a href="https://miraldure.com/Board/Index/29">밀내음 소식지</a></li>
+              <li><a href="https://miraldure.com/Board/Index/14866">교실 이야기</a></li>
+              <li><a href="https://miraldure.com/Board/Index/14874">학교장 러브레터</a></li>
+            </ul></div>
+            <div><h3>마을과 신앙</h3><ul>
+              <li><a href="https://miraldure.com/Link/Index/45">밀알두레마을</a></li>
+              <li><a href="https://miraldure.com/Page/Index/47">신앙교육</a></li>
+              <li><a href="https://miraldure.com/Page/Index/53">교육연구소</a></li>
+              <li><a href="https://miraldure.com/Page/Index/24">후원안내</a></li>
+            </ul></div>
+          </div>
         </div>
-      </div>
-    </details>
+      </details>
+    </div>
   </div>
 </header>
 
 <main id="main">
 
-  <section class="hero">
-    <div class="container hero__grid">
-      <div class="hero__text">
-        <h1>한 알의 밀이 땅에 떨어져 죽지 아니하면 한 알 그대로 있고 죽으면 많은 열매를 맺느니라</h1>
-        <p class="hero__cite">요한복음 12장 24절</p>
-        <p class="hero__sub">사단법인 밀알두레교육공동체가 세운 1학년부터 12학년까지의 기독교 대안학교</p>
-        <div class="actions">
-          <a class="btn btn--primary" href="https://miraldure.com/Board/Detail/27/36261">2027학년도 수시모집 안내</a>
-          <a class="btn btn--quiet" href="https://miraldure.com/Page/Index/9453">학교홍보영상</a>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__stage">
+      <figure class="hero__slide" data-slot="hero-1" data-alt="산자락 둘레길을 웃으며 걷는 6학년 학생들">
+        <img src="images/hero-1.jpg" width="2000" height="1500" alt="산자락 둘레길을 웃으며 걷는 6학년 학생들" fetchpriority="high">
+        <figcaption data-keep>6학년 지리산 둘레길 동행프로젝트</figcaption>
+      </figure>
+      <figure class="hero__slide" data-slot="hero-2" data-alt="징검다리를 건너는 12학년 학생들">
+        <img src="images/hero-2.jpg" width="2000" height="1500" alt="징검다리를 건너는 12학년 학생들">
+        <figcaption data-keep>12학년 졸업여행</figcaption>
+      </figure>
+      <figure class="hero__slide" data-slot="hero-3" data-alt="일본 와코소학교 무대에서 사물놀이를 공연하는 초등 학생들">
+        <img src="images/hero-3.jpg" width="2000" height="1500" alt="일본 와코소학교 무대에서 사물놀이를 공연하는 초등 학생들">
+        <figcaption data-keep>초등과정 일본 해외이동배움</figcaption>
+      </figure>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1 id="hero-title">한 알의 밀이 땅에 떨어져 죽지 아니하면 한 알 그대로 있고 죽으면 많은 열매를 맺느니라</h1>
+          <p class="hero__cite">요한복음 12장 24절</p>
+          <p class="hero__sub">사단법인 밀알두레교육공동체가 세운 1학년부터 12학년까지의 기독교 대안학교</p>
+          <div class="actions">
+            <a class="btn btn--light" href="https://miraldure.com/Board/Detail/27/36261">2027학년도 수시모집 안내</a>
+            <a class="btn btn--ghost" href="https://miraldure.com/Page/Index/9453">학교홍보영상</a>
+          </div>
         </div>
       </div>
     </div>
-    <figure class="photo hero__photo" data-slot="hero" data-alt="가을빛에 고개 숙인 밀이삭">
-      <img src="images/wheat.jpg" width="620" height="560" alt="가을빛에 고개 숙인 밀이삭" fetchpriority="high">
-    </figure>
   </section>
 
-  <section class="container section essay" aria-labelledby="essay-title">
-    <h2 id="essay-title">이번 가을, 밀알들이 걸어간 길</h2>
-    <div class="essay__grid">
-      <figure class="essay__main">
-        <div class="photo" data-slot="life-1" data-alt="단풍 든 숲길에 모여 앉은 6학년 학생들"><img src="images/life-jirisan.jpg" width="1600" height="1200" alt="단풍 든 숲길에 모여 앉은 6학년 학생들" loading="lazy"></div>
-        <figcaption><a href="https://miraldure.com/Board/Detail/41/35792">6학년 지리산 둘레길 동행 프로젝트</a>, 10월 27일부터 30일까지</figcaption>
-      </figure>
-      <figure class="essay__side">
-        <div class="photo" data-slot="life-2" data-alt="가을 운동장에서 피구를 하는 중등 학생들"><img src="images/life-dodgeball.jpg" width="1600" height="1200" alt="가을 운동장에서 피구를 하는 중등 학생들" loading="lazy"></div>
-        <figcaption><a href="https://miraldure.com/Board/Detail/41/35850">중등과정 피구대회</a></figcaption>
-      </figure>
-      <figure class="essay__side">
-        <div class="photo" data-slot="life-3" data-alt="태극기를 들고 함께 선 12학년 학생들과 선생님"><img src="images/life-gradtrip.jpg" width="1600" height="1200" alt="태극기를 들고 함께 선 12학년 학생들과 선생님" loading="lazy"></div>
-        <figcaption><a href="https://miraldure.com/Board/Detail/44/36317">12학년 졸업여행</a>, 12월 8일부터 11일까지</figcaption>
-      </figure>
+  <section class="container section intro" aria-labelledby="intro-title">
+    <h2 id="intro-title" class="intro__statement">기독교 세계관을 토대로 하나님의 일꾼을 양성하는 학교</h2>
+    <div class="intro__cols">
+      <div>
+        <h3>삼위일체 교육</h3>
+        <p>학교와 가정과 교회가 함께 아이를 기릅니다. 하나님의 주 되심을 일상에서 고백하는 가정, 하나님 나라를 건강하게 세우는 교회와 손잡습니다.</p>
+      </div>
+      <div>
+        <h3>12학년 통합교육</h3>
+        <p>1교장 3교감 체제로 초등 1~5학년, 중등 6~9학년, 고등 10~12학년의 교육과정을 하나로 잇습니다.</p>
+      </div>
+      <p class="intro__more"><a href="https://miraldure.com/Page/Index/16">학교의 특색 더 보기</a></p>
     </div>
   </section>
 
-  <section class="container section figures" aria-labelledby="figures-title">
-    <h2 id="figures-title" class="visually-hidden">밀알두레학교 한눈에 보기</h2>
-    <dl class="figures__row">
-      <div><dt class="figure">2011</dt><dd>남양주에서 밀알두레학교 개교</dd></div>
-      <div><dt class="figure">12<span>학년</span></dt><dd>초등 1~5학년, 중등 6~9학년, 고등 10~12학년이 한 학교에서</dd></div>
-      <div><dt class="figure">12<span>기</span></dt><dd>2025년 제12기 졸업</dd></div>
-    </dl>
+  <section class="section gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="section__head">
+        <h2 id="gallery-title">교실 밖에서 자라는 아이들</h2>
+        <a class="more" href="https://miraldure.com/Board/Index/31">미디어갤러리 전체 보기</a>
+      </div>
+      <ul class="mosaic">
+        <li class="mosaic__item mosaic__item--hero">
+          <a href="https://miraldure.com/Board/Detail/44/36317">
+            <div class="photo" data-slot="g-1" data-alt="신사 앞 돌계단에 모여 앉은 12학년 학생들"><img src="images/g-gradtrip.jpg" width="1400" height="1050" alt="신사 앞 돌계단에 모여 앉은 12학년 학생들" loading="lazy"></div>
+            <span class="mosaic__cap"><span class="mosaic__tag">고등과정</span>별을 노래하던 청년의 길에서, 나의 길을 묻다</span>
+          </a>
+        </li>
+        <li class="mosaic__item">
+          <a href="https://miraldure.com/Board/Detail/39/35679">
+            <div class="photo" data-slot="g-2" data-alt="집게로 쓰레기를 줍는 초등 학생들"><img src="images/g-plogging.jpg" width="900" height="675" alt="집게로 쓰레기를 줍는 초등 학생들" loading="lazy"></div>
+            <span class="mosaic__cap"><span class="mosaic__tag">초등과정</span>셋째배움마당 플로깅</span>
+          </a>
+        </li>
+        <li class="mosaic__item">
+          <a href="https://miraldure.com/Board/Detail/39/35523">
+            <div class="photo" data-slot="g-3" data-alt="직접 만든 손수건을 들어 보이는 학생"><img src="images/g-japan.jpg" width="900" height="675" alt="직접 만든 손수건을 들어 보이는 학생" loading="lazy"></div>
+            <span class="mosaic__cap"><span class="mosaic__tag">초등과정</span>일본 해외이동배움</span>
+          </a>
+        </li>
+        <li class="mosaic__item mosaic__item--wide">
+          <a href="https://miraldure.com/Board/Detail/41/35803">
+            <div class="photo" data-slot="g-4" data-alt="중국 자매학교 운동장에 모인 학생들"><img src="images/g-china.jpg" width="900" height="675" alt="중국 자매학교 운동장에 모인 학생들" loading="lazy"></div>
+            <span class="mosaic__cap"><span class="mosaic__tag">중등과정</span>7학년 중국 해외이동배움</span>
+          </a>
+        </li>
+        <li class="mosaic__item">
+          <a href="https://miraldure.com/Board/Detail/44/35894">
+            <div class="photo" data-slot="g-5" data-alt="활시위를 당기는 고등과정 학생들"><img src="images/g-archery.jpg" width="900" height="675" alt="활시위를 당기는 고등과정 학생들" loading="lazy"></div>
+            <span class="mosaic__cap"><span class="mosaic__tag">고등과정</span>함께 시위를 당긴 하루, 양궁대회</span>
+          </a>
+        </li>
+        <li class="mosaic__item">
+          <a href="https://miraldure.com/Board/Detail/39/36108">
+            <div class="photo" data-slot="g-6" data-alt="불가에 둘러앉아 마시멜로를 굽는 학생들"><img src="images/g-mt.jpg" width="900" height="675" alt="불가에 둘러앉아 마시멜로를 굽는 학생들" loading="lazy"></div>
+            <span class="mosaic__cap"><span class="mosaic__tag">초등과정</span>초등과정 자치회 MT</span>
+          </a>
+        </li>
+        <li class="mosaic__item">
+          <a href="https://miraldure.com/Board/Detail/39/35162">
+            <div class="photo" data-slot="g-7" data-alt="흙공을 빚는 초등 학생들"><img src="images/g-env.jpg" width="900" height="675" alt="흙공을 빚는 초등 학생들" loading="lazy"></div>
+            <span class="mosaic__cap"><span class="mosaic__tag">초등과정</span>9월 환경 주제중심</span>
+          </a>
+        </li>
+        <li class="mosaic__item">
+          <a href="https://miraldure.com/Board/Detail/39/36082">
+            <div class="photo" data-slot="g-8" data-alt="정답판을 번쩍 들어 올린 초등 학생들"><img src="images/g-bible.jpg" width="900" height="675" alt="정답판을 번쩍 들어 올린 초등 학생들" loading="lazy"></div>
+            <span class="mosaic__cap"><span class="mosaic__tag">초등과정</span>성경헤븐벨</span>
+          </a>
+        </li>
+      </ul>
+    </div>
   </section>
 
-  <section class="band band--moss" aria-labelledby="admission-title">
-    <div class="container admission">
-      <div>
-        <h2 id="admission-title">2027학년도 수시모집, 여러분을 초대합니다</h2>
-        <p class="lead">밀알두레학교에서 다가오는 미래를 행복하게 품으세요.</p>
-        <p class="admission__links">
-          <a href="https://miraldure.com/Board/Detail/27/36261">자세한 내용 보기</a>
-          <a href="https://miraldure.com/Board/Index/36">자주 묻는 질문</a>
-        </p>
-      </div>
-      <dl class="facts">
-        <div><dt>대상</dt><dd>예비초부터 현재 9학년(중3)까지</dd></div>
-        <div><dt>신입생 접수</dt><dd><span class="date">2027년 2월 12일</span> 금요일까지</dd></div>
-        <div><dt>편입생 접수</dt><dd><span class="date">2027년 1월 15일</span> 금요일까지</dd></div>
+  <section class="container section path" aria-labelledby="path-title">
+    <div class="section__head">
+      <h2 id="path-title">1학년부터 12학년까지, 한 학교에서</h2>
+    </div>
+    <ol class="path__list">
+      <li class="path__step">
+        <div class="photo path__photo" data-slot="path-1" data-alt="플로깅 집게를 들고 웃는 초등 학생"><img src="images/path-elem.jpg" width="900" height="1200" alt="플로깅 집게를 들고 웃는 초등 학생" loading="lazy"></div>
+        <p class="path__grades">1~5학년</p>
+        <h3><a href="https://miraldure.com/Link/Index/35183">초등과정</a></h3>
+        <ul class="path__links">
+          <li><a href="https://miraldure.com/Board/Detail/39/35523">일본 해외이동배움</a></li>
+          <li><a href="https://miraldure.com/Board/Detail/39/36128">5학년 돋움여행</a></li>
+          <li><a href="https://miraldure.com/Board/Detail/39/36082">성경헤븐벨</a></li>
+        </ul>
+      </li>
+      <li class="path__step">
+        <div class="photo path__photo" data-slot="path-2" data-alt="산길을 줄지어 걷는 중등 학생들"><img src="images/path-middle.jpg" width="900" height="675" alt="산길을 줄지어 걷는 중등 학생들" loading="lazy"></div>
+        <p class="path__grades">6~9학년</p>
+        <h3><a href="https://miraldure.com/Link/Index/35188">중등과정</a></h3>
+        <ul class="path__links">
+          <li><a href="https://miraldure.com/Board/Detail/41/35792">6학년 지리산 둘레길 동행프로젝트</a></li>
+          <li><a href="https://miraldure.com/Board/Detail/41/35803">7학년 중국 해외이동배움</a></li>
+          <li><a href="https://miraldure.com/Board/Detail/41/36269">전국 청소년 글쓰기 대회 당선</a></li>
+        </ul>
+      </li>
+      <li class="path__step">
+        <div class="photo path__photo" data-slot="path-3" data-alt="양궁장에서 활을 겨누는 고등과정 학생"><img src="images/path-high.jpg" width="900" height="1200" alt="양궁장에서 활을 겨누는 고등과정 학생" loading="lazy"></div>
+        <p class="path__grades">10~12학년</p>
+        <h3><a href="https://miraldure.com/Link/Index/35189">고등과정</a></h3>
+        <ul class="path__links">
+          <li><a href="https://miraldure.com/Link/Index/43">소명과 진학</a></li>
+          <li><a href="https://miraldure.com/Board/Detail/44/36064">넷째배움마당 리츄얼 OT</a></li>
+          <li><a href="https://miraldure.com/Board/Detail/44/36317">12학년 졸업여행</a></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section class="band band--forest" aria-labelledby="figures-title">
+    <div class="container figures">
+      <h2 id="figures-title">한 알의 밀이 되어 온 시간</h2>
+      <dl class="figures__row">
+        <div><dt class="figure">2005</dt><dd>두레학교 개교</dd></div>
+        <div><dt class="figure">2011</dt><dd>밀알두레학교 개교</dd></div>
+        <div><dt class="figure">12<span>기</span></dt><dd>2014년 제1기부터 2025년 제12기까지 졸업</dd></div>
+        <div><dt class="figure">4<span>개국</span></dt><dd>일본, 중국, 몽골, 미국의 학교와 자매결연 및 협약</dd></div>
       </dl>
+      <p class="figures__more"><a href="https://miraldure.com/Page/Index/19">학교 연혁 보기</a></p>
+    </div>
+  </section>
+
+  <section class="container section duo" aria-label="밀알두레마을과 신앙교육">
+    <article class="duo__panel">
+      <div class="photo" data-slot="village" data-alt="밤 마당 화덕에 둘러앉은 초등 자치회 학생들"><img src="images/village.jpg" width="1400" height="1050" alt="밤 마당 화덕에 둘러앉은 초등 자치회 학생들" loading="lazy"></div>
+      <div class="duo__text">
+        <h3><a href="https://miraldure.com/Link/Index/45">밀알두레마을</a></h3>
+        <p>학교가 마을이고 학생은 주민으로 생활하며 작은 사회를 경험합니다. 1이장 3부이장을 중심으로 학생자치회가 교육활동을 계획하고 운영합니다.</p>
+      </div>
+    </article>
+    <article class="duo__panel">
+      <div class="photo" data-slot="faith" data-alt="찬양집회에서 어깨동무를 한 중등 학생들"><img src="images/faith.jpg" width="1400" height="1050" alt="찬양집회에서 어깨동무를 한 중등 학생들" loading="lazy"></div>
+      <div class="duo__text">
+        <h3><a href="https://miraldure.com/Page/Index/47">신앙교육</a></h3>
+        <p>매일 아침 20분 말씀을 묵상하고, 하루 세 번 나라와 학교, 친구와 가정을 위해 기도합니다.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="band band--paper" aria-labelledby="admission-title">
+    <div class="container admission">
+      <div class="photo admission__photo" data-slot="admission" data-alt="단풍 든 숲길에 모여 앉은 6학년 학생들"><img src="images/life-jirisan.jpg" width="1600" height="1200" alt="단풍 든 숲길에 모여 앉은 6학년 학생들" loading="lazy"></div>
+      <div class="admission__body">
+        <h2 id="admission-title">2027학년도 수시모집</h2>
+        <p class="lead">밀알두레학교에서 다가오는 미래를 행복하게 품으세요.</p>
+        <dl class="facts">
+          <div><dt>대상</dt><dd>예비초부터 현재 9학년(중3)까지</dd></div>
+          <div><dt>신입생 접수</dt><dd><strong>2027년 2월 12일</strong> 금요일까지</dd></div>
+          <div><dt>편입생 접수</dt><dd><strong>2027년 1월 15일</strong> 금요일까지</dd></div>
+          <div><dt>신입생 모집</dt><dd>2개 반 32명, 각 반 16명</dd></div>
+        </dl>
+        <ol class="steps" aria-label="전형 절차">
+          <li>서류심사</li>
+          <li>5일 체험</li>
+          <li>면접</li>
+          <li>합격자 발표 및 등록</li>
+        </ol>
+        <div class="actions">
+          <a class="btn btn--primary" href="https://miraldure.com/Board/Detail/27/36261">모집 요강 보기</a>
+          <a class="btn btn--quiet" href="https://miraldure.com/Link/Index/34094">온라인 접수</a>
+          <a class="btn btn--quiet" href="https://miraldure.com/Board/Index/36">자주 묻는 질문</a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -156,47 +295,46 @@
     <section aria-labelledby="stories-title">
       <div class="section__head">
         <h2 id="stories-title">과정별 소식</h2>
+        <a class="more" href="https://miraldure.com/Board/Index/29">밀내음 소식지</a>
       </div>
       <ul class="rows rows--labelled">
         <li><a href="https://miraldure.com/Board/Detail/39/36128"><span class="rows__label">초등과정</span>2026학년도 5학년 돋움여행</a></li>
         <li><a href="https://miraldure.com/Board/Detail/41/36269"><span class="rows__label">중등과정</span>2026년 전국 청소년 글쓰기 대회 당선</a></li>
         <li><a href="https://miraldure.com/Board/Detail/44/36336"><span class="rows__label">고등과정</span>고등과정 성교육</a></li>
-        <li><a href="https://miraldure.com/Board/Detail/31/36215"><span class="rows__label">학교생활</span>2027학년도 2차 입학원서 접수 안내</a></li>
+        <li><a href="https://miraldure.com/Board/Detail/41/36197"><span class="rows__label">중등과정</span>중등과정 작작캠페인 2기</a></li>
+        <li><a href="https://miraldure.com/Board/Detail/41/36156"><span class="rows__label">중등과정</span>찬양집회</a></li>
       </ul>
     </section>
   </div>
 
-  <section class="container section pair" aria-label="밀알두레마을과 신앙교육">
-    <article class="pair__item">
-      <figure class="photo pair__photo" data-slot="village" data-alt="플로깅 도구를 들고 함께 모인 초등 학생들">
-        <img src="images/village-plogging.jpg" width="1600" height="1200" alt="플로깅 도구를 들고 함께 모인 초등 학생들" loading="lazy">
-      </figure>
-      <h3><a href="https://miraldure.com/Page/Index/76">밀알두레마을</a></h3>
-      <p>학교가 마을이고 학생은 주민입니다. 1학년부터 12학년까지 마을회의에서 일상의 일을 함께 의논하고 결정합니다.</p>
-    </article>
-    <article class="pair__item">
-      <figure class="photo pair__photo" data-slot="faith" data-alt="길벗채플에 모여 앉은 고등과정 학생들">
-        <img src="images/faith-chapel.jpg" width="1600" height="1200" alt="길벗채플에 모여 앉은 고등과정 학생들" loading="lazy">
-      </figure>
-      <h3><a href="https://miraldure.com/Page/Index/47">신앙교육</a></h3>
-      <p>매일 아침 20분 말씀을 묵상하고, 하루 세 번 나라와 학교, 친구와 가정을 위해 기도합니다.</p>
-    </article>
-  </section>
-
-  <section class="band band--paper" aria-labelledby="quick-title">
-    <div class="container quick">
-      <h2 id="quick-title">바로가기</h2>
-      <ul class="quick__list">
-        <li><a href="https://miraldure.com/Page/Index/34">입학안내/상담</a></li>
-        <li><a href="https://miraldure.com/Page/Index/24">후원안내</a></li>
-        <li><a href="https://miraldure.com/Board/Index/36">자주 묻는 질문</a></li>
-        <li><a href="https://www.instagram.com/miraldure">인스타그램</a></li>
-        <li><a href="https://miraldure.com/Board/Index/29">밀내음</a></li>
-        <li><a href="https://miraldure.com/Page/Index/25">찾아오시는 길</a></li>
-        <li><a href="https://miraldure.com/Board/Index/28934">학부모교육</a></li>
-        <li><a href="https://cafe.naver.com/trinityedu">학부모카페</a></li>
-        <li><a href="https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&amp;menuCd=index3">홈텍스</a></li>
-      </ul>
+  <section class="band band--paper-2" aria-labelledby="visit-title">
+    <div class="container visit">
+      <div>
+        <h2 id="visit-title">찾아오시는 길</h2>
+        <address class="visit__address">경기도 남양주시 경강로124번안길 13(이패동)</address>
+        <dl class="visit__contact">
+          <div><dt>대표</dt><dd><a href="tel:031-576-1632">031-576-1632</a></dd></div>
+          <div><dt>행정</dt><dd><a href="tel:031-576-1732">031-576-1732</a></dd></div>
+          <div><dt>입학 문의</dt><dd><a href="mailto:admission@miraldure.com">admission@miraldure.com</a></dd></div>
+        </dl>
+        <div class="actions">
+          <a class="btn btn--primary" href="https://miraldure.com/Page/Index/25">오시는 길 자세히</a>
+          <a class="btn btn--quiet" href="https://miraldure.com/Page/Index/28936">학교버스 노선</a>
+        </div>
+      </div>
+      <nav class="quick" aria-labelledby="quick-title">
+        <h3 id="quick-title">바로가기</h3>
+        <ul class="quick__list">
+          <li><a href="https://miraldure.com/Board/Index/30">매월 식단표</a></li>
+          <li><a href="https://miraldure.com/Board/Index/31">미디어갤러리</a></li>
+          <li><a href="https://miraldure.com/Board/Index/28934">학부모교육</a></li>
+          <li><a href="https://miraldure.com/Page/Index/24">후원안내</a></li>
+          <li><a href="https://www.instagram.com/miraldure">인스타그램</a></li>
+          <li><a href="https://cafe.naver.com/trinityedu">학부모카페</a></li>
+          <li><a href="https://miraldure.com/Board/Index/9460">생활규정 및 각종양식</a></li>
+          <li><a href="https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&amp;menuCd=index3">홈텍스</a></li>
+        </ul>
+      </nav>
     </div>
   </section>
 
@@ -205,18 +343,13 @@
 <footer class="footer">
   <div class="container footer__grid">
     <div>
-      <p class="wordmark">밀알두레학교</p>
+      <img class="footer__logo" src="images/logo.png" width="170" height="45" alt="밀알두레학교">
       <address>
         사단법인 밀알두레교육공동체<br>
-        경기도 남양주시 경강로124번안길 13(이패동)
+        경기도 남양주시 경강로124번안길 13(이패동)<br>
+        대표 031-576-1632, 행정 031-576-1732, 팩스 031-576-1532
       </address>
     </div>
-    <dl class="footer__contact">
-      <div><dt>대표</dt><dd><a href="tel:031-576-1632">031-576-1632</a></dd></div>
-      <div><dt>행정</dt><dd><a href="tel:031-576-1732">031-576-1732</a></dd></div>
-      <div><dt>팩스</dt><dd>031-576-1532</dd></div>
-      <div><dt>입학 문의</dt><dd><a href="mailto:admission@miraldure.com">admission@miraldure.com</a></dd></div>
-    </dl>
     <ul class="footer__family" aria-label="관련 사이트">
       <li><a href="http://www.wako.ed.jp/">일본 자매학교</a></li>
       <li><a href="https://www.dgfls.net/">중국 자매학교</a></li>
