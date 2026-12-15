@@ -1,5 +1,5 @@
-/* Hallmark · shape: Collage editorial · genre: editorial · theme: Garden (deal manual, picked by tone request; accent desaturated, sage and wheat sheets added, Korean faces) · job: attend · draw: manual, v4 from references (The Quaker School at Horsham, Where Opportunity Takes Root)
- * hero: one huge serif phrase with the school's own photographs scattered around it · nav: logo, five links, an admissions button and a full-menu disclosure · footer: forest mast with contacts, quick links and the name set large · imagery: photographs (the school gallery, 24) · signature: 한 알의 밀 set huge in a collage of students' photographs
+/* Hallmark · shape: Collage editorial · genre: editorial · theme: Garden (deal manual, picked by tone request; accent desaturated, sage and wheat sheets added, Korean faces) · job: attend · draw: manual, v5 from references (The Quaker School at Horsham, Where Opportunity Takes Root, Aesop, Patagonia Stories, Kinfolk)
+ * hero: one huge serif phrase with the school's own photographs scattered around it · nav: logo, five links, an admissions button and a full-menu disclosure · footer: forest mast with contacts, quick links and the name set large · imagery: photographs (the school gallery, 24) · signature: 한 알의 밀 set huge in a collage of students' photographs; a lead story over its photograph and a sideways rail
  * axes: light/roman-serif/chromatic-green · posture: generous · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P2 H2 E2 S2 R2 V2 · weakest: E, the logo file is a 170px original, so it stays at its native size */
 /* waive 58: the hero carries the full verse from the current homepage beneath its first phrase; cutting scripture would change its meaning */
@@ -82,10 +82,10 @@ a:hover { text-decoration-color: var(--color-accent); }
 .mg--2 { right: 6%; top: 34%; width: 13%; }
 .mg--3 { left: 10%; bottom: 10%; width: 8%; }
 
-/* one big photograph in white space */
-.feature { margin: 0 auto; padding-bottom: var(--section-gap); }
-.feature__photo { width: min(100%, 1040px); margin-inline: auto; aspect-ratio: 16 / 10; border-radius: 6px; }
-.feature figcaption { width: min(100%, 1040px); margin: var(--space-md) auto 0; font-size: var(--text-sm); color: var(--color-muted); }
+/* one photograph across the full width, as a magazine spread */
+.feature { margin: 0; padding-bottom: var(--section-gap); }
+.feature__photo { width: 100%; height: min(72svh, 760px); }
+.feature figcaption { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
 .feature figcaption a { color: var(--color-ink-2); }
 
 /* sheets: rounded soft panels */
@@ -112,23 +112,27 @@ a:hover { text-decoration-color: var(--color-accent); }
 .path ul a { display: block; padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid color-mix(in oklab, var(--color-sage-ink) 20%, transparent); color: var(--color-ink); text-decoration: none; }
 .path ul a:hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
 
-/* stories: staggered photographs, captions beneath */
-.stories { padding-block: var(--section-gap); }
-.stories__head { text-align: center; margin-bottom: var(--space-3xl); }
-.stories__head .chapter__title { margin-inline: auto; max-width: none; }
-.scatter { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-3xl); align-items: start; }
-.sc a { display: block; color: var(--color-ink); text-decoration: none; }
-.sc__photo { aspect-ratio: 4 / 3; border-radius: 6px; }
-.sc__tag { display: block; margin-top: var(--space-md); font-size: var(--text-xs); color: var(--color-muted); }
-.sc__title { display: block; margin-top: var(--space-3xs); font: 500 var(--text-lg)/1.4 var(--font-display); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 0.3em; transition: text-decoration-color var(--dur-short) var(--ease-out); }
-.sc a:hover .sc__title { text-decoration-color: var(--color-accent); }
-.sc--a { grid-column: 1 / span 7; }
-.sc--b { grid-column: 9 / span 4; margin-top: var(--space-4xl); }
-.sc--c { grid-column: 2 / span 4; }
-.sc--d { grid-column: 7 / span 5; margin-top: var(--space-2xl); }
-.sc--e { grid-column: 1 / span 5; margin-top: var(--space-xl); }
-.sc--f { grid-column: 7 / span 6; }
-.sc--a .sc__title { font-size: var(--text-xl); }
+/* section head on a thin rule, a link at its end */
+.rulehead { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: baseline; gap: var(--space-lg); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-ink); margin-bottom: var(--space-2xl); }
+.rulehead h2 { font: 400 clamp(1.75rem, 1.4vw + 1rem, 2.5rem)/1.3 var(--font-display); letter-spacing: -0.03em; }
+
+/* stories: one lead story over its photograph, then a rail that scrolls sideways */
+.stories { padding-block: var(--section-gap) var(--section-gap); }
+.lead-story { position: relative; display: block; color: var(--color-on-dark); text-decoration: none; border-radius: 6px; overflow: hidden; }
+.lead-story__photo { aspect-ratio: 16 / 8; }
+.lead-story__text { position: absolute; z-index: 2; inset: auto 0 0 0; padding: var(--space-4xl) var(--space-2xl) var(--space-2xl); background: linear-gradient(to top, color-mix(in oklab, var(--scrim) 92%, transparent) 0%, color-mix(in oklab, var(--scrim) 70%, transparent) 55%, transparent 100%); display: grid; gap: var(--space-sm); justify-items: start; }
+.lead-story__tag { font-size: var(--text-sm); color: var(--color-on-dark-muted); }
+.lead-story h3 { max-width: 18em; color: var(--color-on-dark); font: 500 clamp(1.75rem, 2.2vw + 1rem, 3.25rem)/1.25 var(--font-display); letter-spacing: -0.03em; }
+.lead-story__read { margin-top: var(--space-xs); display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--space-md); border-radius: var(--radius-pill); background: var(--color-on-dark); color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; transition: background-color var(--dur-short) var(--ease-out); }
+.lead-story:hover .lead-story__read { background: var(--color-wheat); }
+.lead-story:focus-visible { outline-offset: 4px; }
+.rail { list-style: none; margin: var(--space-2xl) 0 0; padding: 0 0 var(--space-md); display: grid; grid-auto-flow: column; grid-auto-columns: minmax(260px, 340px); gap: var(--gap-columns); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); padding-inline: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); scrollbar-width: thin; }
+.rail li { scroll-snap-align: start; }
+.rail a { display: block; color: var(--color-ink); text-decoration: none; }
+.rail__photo { aspect-ratio: 4 / 3; border-radius: 6px; }
+.rail__tag { display: block; margin-top: var(--space-md); font-size: var(--text-xs); color: var(--color-muted); }
+.rail__title { display: block; margin-top: var(--space-3xs); font: 500 var(--text-lg)/1.4 var(--font-display); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 0.3em; transition: text-decoration-color var(--dur-short) var(--ease-out); }
+.rail a:hover .rail__title { text-decoration-color: var(--color-accent); }
 
 /* figures on the forest sheet */
 .figures { margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
@@ -137,15 +141,16 @@ a:hover { text-decoration-color: var(--color-accent); }
 .figures dt span { margin-left: var(--space-3xs); font-size: 0.36em; color: var(--color-on-dark-muted); }
 .figures dd { margin: var(--space-md) 0 0; max-width: 17em; }
 
-/* village and faith, asymmetric */
-.duo { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); column-gap: var(--space-3xl); align-items: start; padding-block: var(--section-gap); }
-.duo__item--narrow { margin-top: var(--space-4xl); }
-.duo__photo { aspect-ratio: 4 / 3; border-radius: 6px; }
-.duo__item--narrow .duo__photo { aspect-ratio: 4 / 5; }
-.duo h3 { margin-top: var(--space-lg); font: 500 var(--text-2xl)/1.2 var(--font-display); }
-.duo h3 a { text-decoration: none; }
-.duo h3 a:hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
-.duo p { margin-top: var(--space-sm); max-width: 32em; }
+/* village and faith: text on paper, the photograph running to the window edge */
+.split { padding-block: var(--section-gap); display: grid; gap: var(--space-3xl); }
+.split__row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: var(--space-3xl); }
+.split__row { padding-inline-start: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); }
+.split__row--flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); padding-inline: 0 max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); }
+.split__row--flip .split__text { order: 2; }
+.split__photo { aspect-ratio: 4 / 3; min-height: 420px; }
+.split h3 { font: 500 clamp(2rem, 1.6vw + 1.2rem, 3rem)/1.2 var(--font-display); letter-spacing: -0.03em; }
+.split p { margin-top: var(--space-md); max-width: 26em; }
+.split .btn { margin-top: var(--space-xl); }
 
 /* admission on the wheat sheet */
 .admission { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-3xl); }
@@ -162,7 +167,7 @@ a:hover { text-decoration-color: var(--color-accent); }
 
 /* news */
 .news { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3xl); padding-block: var(--section-gap); }
-.news__head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-md); margin-bottom: var(--space-lg); }
+.news__head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-md); margin-bottom: var(--space-sm); }
 .news h2 { font: 300 var(--text-2xl)/1.2 var(--font-body); letter-spacing: -0.03em; }
 .rows { list-style: none; margin: 0; padding: 0; border-top: var(--rule-hair) solid var(--color-ink); }
 .rows a { display: flex; gap: var(--space-md); align-items: baseline; padding: var(--space-md) 0; border-bottom: var(--rule-hair) solid var(--color-rule); color: var(--color-ink); text-decoration: none; transition: color var(--dur-short) var(--ease-out); }
@@ -200,13 +205,14 @@ a:hover { text-decoration-color: var(--color-accent); }
   .mg { display: none; }
   .path { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); }
   .path__photo { aspect-ratio: 16 / 10; }
-  .scatter { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-2xl); }
-  .sc { grid-column: auto !important; margin-top: 0 !important; }
-  .sc--a { grid-column: 1 / -1 !important; }
+  .split__row, .split__row--flip { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .split__row--flip .split__text { order: 0; }
+  .split__row, .split__row--flip { padding-inline: 0; }
+  .split__text { padding-inline: var(--gutter); }
+  .split__photo { order: -1; min-height: 0; }
+  .lead-story__photo { aspect-ratio: 4 / 3; }
   .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
-  .duo, .admission, .news, .footer__top { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); }
-  .duo__item--narrow { margin-top: 0; }
-  .duo__item--narrow .duo__photo { aspect-ratio: 4 / 3; }
+  .admission, .news, .footer__top { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); }
 }
 @media (max-width: 40rem) {
   :root { --gutter: 20px; --section-gap: 80px; --section-gap-s: 64px; }
@@ -229,7 +235,11 @@ a:hover { text-decoration-color: var(--color-accent); }
   .chapter__text { font-size: var(--text-md); }
   .sheet { border-radius: 20px 20px 0 0; }
   .sheet--wheat, .sheet--forest { border-radius: 20px; margin-inline: var(--space-xs); }
-  .scatter { grid-template-columns: minmax(0, 1fr); }
+  .rulehead { grid-template-columns: minmax(0, 1fr) auto; row-gap: var(--space-xs); }
+  .rulehead .chapter__no { grid-column: 1 / -1; }
+  .lead-story__photo { aspect-ratio: 3 / 4; }
+  .lead-story__text { padding: var(--space-2xl) var(--space-lg) var(--space-lg); }
+  .feature__photo { height: 56svh; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-lg); }
   .facts > div { grid-template-columns: 6rem minmax(0, 1fr); }
   .footer__links { flex-wrap: wrap; }
