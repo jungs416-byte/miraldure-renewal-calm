@@ -14,6 +14,9 @@ a:hover { text-decoration-color: var(--color-accent); }
 .skip { position: absolute; left: var(--space-md); top: -100px; z-index: var(--z-modal); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); border-radius: var(--radius-card); }
 .skip:focus-visible { top: var(--space-md); }
 
+/* one warm grade over every photograph, so phone snapshots sit together */
+[data-slot] > img { filter: sepia(0.14) saturate(0.82) contrast(1.04) brightness(1.02); }
+
 /* buttons */
 .actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
 .actions--center { justify-content: center; }
@@ -48,7 +51,10 @@ a:hover { text-decoration-color: var(--color-accent); }
 /* hero: the phrase set huge, photographs scattered around it */
 .hero { position: relative; min-height: min(calc(100svh - 72px), 840px); display: grid; place-items: center; padding: var(--space-2xl) var(--gutter); overflow: hidden; }
 .hero__collage { position: absolute; inset: 0; pointer-events: none; }
-.cl { position: absolute; border-radius: 6px; }
+.cl { position: absolute; border-radius: 4px; box-shadow: 0 0 0 6px var(--color-on-dark), 0 18px 40px -18px color-mix(in oklab, var(--scrim) 45%, transparent); animation: drift 9s var(--ease-in-out) infinite alternate; }
+.cl--1 { rotate: -2deg; } .cl--2 { rotate: 2.5deg; animation-delay: -3s; } .cl--3 { rotate: 3deg; animation-delay: -5s; } .cl--4 { rotate: -1.5deg; animation-delay: -2s; } .cl--5 { rotate: -3deg; animation-delay: -6s; } .cl--6 { rotate: 2deg; animation-delay: -4s; } .cl--7 { rotate: -2.5deg; animation-delay: -1s; }
+@keyframes drift { from { transform: translateY(0); } to { transform: translateY(-10px); } }
+@media (prefers-reduced-motion: reduce) { .cl { animation: none; } }
 .cl--1 { left: 4%; top: 9%; width: 17%; aspect-ratio: 4 / 3; }
 .cl--2 { right: 5%; top: 6%; width: 15%; aspect-ratio: 4 / 3; }
 .cl--3 { left: 9%; bottom: 8%; width: 9%; aspect-ratio: 3 / 4; }
@@ -77,10 +83,27 @@ a:hover { text-decoration-color: var(--color-accent); }
 .chapter__body .chapter__title { margin-inline: auto; max-width: 16em; }
 .chapter__text { margin: var(--space-xl) auto 0; max-width: 34em; font-size: var(--text-lead); line-height: 1.65; }
 .chapter__aside { position: absolute; inset: 0; pointer-events: none; }
-.mg { position: absolute; border-radius: 6px; aspect-ratio: 4 / 3; }
+.mg { position: absolute; border-radius: 4px; aspect-ratio: 4 / 3; box-shadow: 0 0 0 5px var(--color-on-dark), 0 14px 30px -16px color-mix(in oklab, var(--scrim) 40%, transparent); }
+.mg--1 { rotate: -3deg; } .mg--2 { rotate: 2deg; } .mg--3 { rotate: 4deg; }
 .mg--1 { left: 5%; top: 14%; width: 11%; }
 .mg--2 { right: 6%; top: 34%; width: 13%; }
 .mg--3 { left: 10%; bottom: 10%; width: 8%; }
+
+/* the vision verse */
+.vision { margin: var(--space-2xl) auto 0; max-width: 30em; }
+.vision p { font: 400 clamp(1.125rem, 0.5vw + 1rem, 1.375rem)/1.8 var(--font-display); color: var(--color-ink); }
+.vision cite { display: block; margin-top: var(--space-sm); font-style: normal; font-size: var(--text-sm); color: var(--color-muted); }
+
+/* education goals: four growths from Luke 2:52 */
+.growth { padding-bottom: var(--section-gap); }
+.growth__head { max-width: 46rem; margin: 0 auto var(--space-3xl); text-align: center; }
+.growth__head .chapter__title { font-size: clamp(1.625rem, 1.4vw + 1rem, 2.5rem); }
+.growth__cite { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+.growth__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); align-items: start; }
+.growth__list li:nth-child(even) { margin-top: var(--space-3xl); }
+.growth__photo { aspect-ratio: 3 / 4; border-radius: 4px; box-shadow: 0 0 0 6px var(--color-on-dark), 0 18px 40px -20px color-mix(in oklab, var(--scrim) 40%, transparent); }
+.growth h3 { margin-top: var(--space-lg); font: 500 clamp(2rem, 2vw + 1rem, 3rem)/1.1 var(--font-display); letter-spacing: -0.03em; }
+.growth li p { margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-ink-2); }
 
 /* one photograph across the full width, as a magazine spread */
 .feature { margin: 0; padding-bottom: var(--section-gap); }
@@ -205,6 +228,7 @@ a:hover { text-decoration-color: var(--color-accent); }
   .mg { display: none; }
   .path { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); }
   .path__photo { aspect-ratio: 16 / 10; }
+  .growth__list { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-2xl); }
   .split__row, .split__row--flip { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
   .split__row--flip .split__text { order: 0; }
   .split__row, .split__row--flip { padding-inline: 0; }
@@ -228,7 +252,8 @@ a:hover { text-decoration-color: var(--color-accent); }
   .cl--2 { right: 4%; top: 4%; width: 38%; }
   .cl--3 { left: 40%; top: 46%; width: 22%; bottom: auto; }
   .cl--4 { right: 6%; top: 54%; width: 32%; bottom: auto; }
-  .hero__word { font-size: 4.25rem; }
+  .hero__word { font-size: 3.5rem; }
+  .cl { animation: none; }
   .hero h1 { gap: var(--space-md); }
   .hero__verse { font-size: 1.0625rem; }
   .hero .btn { flex: 1 1 100%; }
