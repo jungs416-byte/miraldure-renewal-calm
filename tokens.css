@@ -9,13 +9,17 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(95.8% 0.024 90); --color-paper-2: oklch(92.6% 0.030 90); --color-paper-3: oklch(89% 0.034 90);
-  --color-ink: oklch(23% 0.050 152); --color-ink-2: oklch(33% 0.048 150); --color-muted: oklch(46% 0.034 142);
-  --color-rule: oklch(83% 0.024 112); --color-rule-2: oklch(68% 0.042 138);
-  --color-accent: oklch(40% 0.062 145); --color-accent-2: oklch(86% 0.040 120); --color-accent-ink: oklch(97% 0.015 95);
-  --color-focus: oklch(40% 0.062 145); --color-forest: oklch(27% 0.034 152); --color-forest-2: oklch(33% 0.036 150); --color-on-dark: oklch(96% 0.014 95); --color-on-dark-muted: oklch(82% 0.022 110); --color-sage: oklch(89% 0.032 138); --color-sage-ink: oklch(30% 0.040 145); --color-wheat-sheet: oklch(92% 0.045 88); --color-wheat: oklch(80% 0.075 85); --scrim: oklch(16% 0.025 150); --tint-moss: oklch(46% 0.060 130 / 0.10); --tint-clay: oklch(54% 0.060 60 / 0.08);
+  /* palette after the Oura design file (awesome-design-md/oura): cream world, ink world, earth bands; its action blue swapped for forest */
+  --color-paper: #f7f1e8; --color-paper-2: #efe7da; --color-paper-3: #e6dccc; --color-surface: #fffcf6;
+  --color-ink: #1c1b1a; --color-ink-2: #4a4741; --color-muted: #838280; --color-mute-2: #a8a5a0;
+  --color-rule: #e1dcd3; --color-rule-2: #cccac7;
+  --color-accent: #224228; --color-accent-2: #ced4b8; --color-accent-ink: #f7f1e8; --color-focus: #224228;
+  --color-forest: #224228; --color-olive: #5c6f5d; --color-sage: #849671; --color-sage-pale: #ced4b8;
+  --color-clay: #6b443d; --color-espresso: #39221e; --color-gold: #af751b; --color-gold-pale: #ddbe78;
+  --color-band: #19191c; --color-band-2: #26262a; --color-on-dark: #fbf8f1; --color-on-dark-muted: #a8a5a0;
+  --scrim: #000000;
   --font-display: "Noto Serif KR", "AppleMyungjo", ui-serif, serif; --font-body: "Pretendard", "Apple SD Gothic Neo", ui-sans-serif, system-ui, sans-serif;
   --font-outlier: "Noto Serif KR", ui-serif, serif;
-  --radius-card: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
-  --tracking-display: -0.02em; --display-weight: 600;
+  --radius-card: 24px; --radius-photo: 40px; --radius-sm: 8px; --radius-pill: 9999px; --rule-hair: 1px; --shadow-card: 0 18px 40px -24px rgb(28 27 26 / 0.28);
+  --tracking-display: -0.02em; --display-weight: 300;
 }
